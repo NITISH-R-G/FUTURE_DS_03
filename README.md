@@ -31,15 +31,15 @@ Welcome to the Repository Automation System. This project demonstrates a self-ma
 <!-- REPO_STRUCTURE_START -->
 - **./**
     - README.md
-    - student_feedback.csv
-    - student_feedback_with_sentiment.csv
     - TASK_3.pdf
-    - student_feedback_with_comments.csv
+    - student_feedback.csv
     - TASK_3.ipynb
+    - student_feedback_with_sentiment.csv
+    - student_feedback_with_comments.csv
     - **scripts/**
-        - generate_diagrams.py
-        - ai_doc_agent.py
         - repo_analyzer.py
+        - ai_doc_agent.py
+        - generate_diagrams.py
 <!-- REPO_STRUCTURE_END -->
 
 ## Architecture Diagrams
@@ -57,11 +57,11 @@ graph TD
     node0 --> node4
     node5["student_feedback_with_comments.csv"]
     node0 --> node5
-    node6["generate_diagrams.py"]
+    node6["repo_analyzer.py"]
     node1 --> node6
     node7["ai_doc_agent.py"]
     node1 --> node7
-    node8["repo_analyzer.py"]
+    node8["generate_diagrams.py"]
     node1 --> node8
     classDef folder fill:#e1f5fe,stroke:#01579b,stroke-width:2px;
     click node1 "scripts" "View scripts"
@@ -69,9 +69,9 @@ graph TD
     click node3 "student_feedback.csv" "View student_feedback.csv"
     click node4 "student_feedback_with_sentiment.csv" "View student_feedback_with_sentiment.csv"
     click node5 "student_feedback_with_comments.csv" "View student_feedback_with_comments.csv"
-    click node6 "scripts/generate_diagrams.py" "View generate_diagrams.py"
+    click node6 "scripts/repo_analyzer.py" "View repo_analyzer.py"
     click node7 "scripts/ai_doc_agent.py" "View ai_doc_agent.py"
-    click node8 "scripts/repo_analyzer.py" "View repo_analyzer.py"
+    click node8 "scripts/generate_diagrams.py" "View generate_diagrams.py"
 ```
 <!-- DIAGRAMS_END -->
 
